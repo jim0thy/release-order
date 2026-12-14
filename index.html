@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-v="5c5a550363">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Release Order: a daily film timeline puzzle</title>
+  <meta name="description" content="Five films. Put them in the order they came out. Three checks. A new reel every day." />
+  <meta name="theme-color" content="#131316" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23131316'/><rect x='14' y='8' width='36' height='48' rx='4' fill='%23f4efe4'/><rect x='19' y='13' width='26' height='10' rx='2' fill='%23ff6b4a'/><rect x='19' y='27' width='26' height='10' rx='2' fill='%23ffb547'/><rect x='19' y='41' width='26' height='10' rx='2' fill='%237cc47f'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Schibsted+Grotesk:wght@400..700&display=swap" />
+  <link rel="stylesheet" href="style.css?v=" />
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <h1 class="logo" aria-label="Release Order"><span class="logo-a">RELEASE</span><span class="logo-b">ORDER</span></h1>
+      <span id="puzzle-label" class="puzzle-label"></span>
+    </header>
+
+    <main>
+      <p id="preview-note" class="preview-note" hidden></p>
+      <p id="how" class="how">Put the five films in the order they came out, <strong>earliest at the top</strong>. Drag a film, or use its arrows. You get <strong>three checks</strong>; films in the right place lock in.</p>
+
+      <div class="status">
+        <span id="checks" class="checks" aria-live="polite"></span>
+        <span id="toast" class="toast" aria-live="assertive"></span>
+      </div>
+
+      <div class="reel-wrap">
+        <p class="end-label top-label"><span aria-hidden="true">▲</span> Earliest</p>
+        <ol id="reel" class="reel" aria-label="The films, earliest first"></ol>
+        <p class="end-label bottom-label"><span aria-hidden="true">▼</span> Latest</p>
+      </div>
+
+      <button id="check-btn" class="btn primary wide">Check order</button>
+
+      <!-- Results -->
+      <section id="results" class="results" hidden>
+        <div class="scorecard">
+          <p id="verdict" class="verdict"></p>
+          <p class="score"><span id="score"></span><span class="out-of">/3</span></p>
+          <div id="score-rows" class="score-rows" aria-hidden="true"></div>
+        </div>
+        <button id="share-btn" class="btn primary wide">Share result</button>
+        <p id="share-msg" class="share-msg" aria-live="polite"></p>
+        <p class="section-note">Tap a film to see it on Letterboxd.</p>
+        <p class="next">Next reel in <span id="countdown"></span></p>
+        <p class="credit">Film data and posters from <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB</a>. This game uses the TMDB API but is not endorsed or certified by TMDB.</p>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="src/main.js?v="></script>
+</body>
+</html>
