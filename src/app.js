@@ -179,7 +179,7 @@ function renderStatus() {
 function toast(text, cls = "") {
   const t = $("toast");
   t.textContent = text;
-  t.className = `toast ${cls}`;
+  t.className = `feedback ${cls}`;
 }
 
 // ---- dragging ----
@@ -260,15 +260,15 @@ $("check-btn").addEventListener("click", () => {
 // ---- results ----
 function showResults(scroll = false) {
   const s = score(game);
-  $("verdict").textContent = s === 1 ? "Perfect reel" : s ? `Solved in ${s}` : "Not this time";
+  $("verdict").textContent = s === 1 ? "Right first time." : s ? `Solved in ${s} checks.` : "Not this time.";
   $("score").textContent = s ?? "X";
   const rows = $("score-rows");
   rows.replaceChildren(...game.tries.map((t) => {
     const r = document.createElement("div");
-    r.className = "r";
+    r.className = "squares";
     for (const ok of t.marks) {
       const sq = document.createElement("span");
-      sq.className = "sq" + (ok ? " ok" : "");
+      if (ok) sq.className = "correct";
       r.append(sq);
     }
     return r;
