@@ -4,7 +4,7 @@
 export const NAME = "Release Order";
 
 /** Puzzle #1. Puzzles are built ahead from this date; change it only before launch. */
-export const LAUNCH = "2026-12-21";
+export const LAUNCH = "2026-12-15";
 
 /** Each day's puzzle starts at 9pm the evening before, in the player's local time. */
 export const RESET_HOUR = 21;
