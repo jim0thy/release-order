@@ -67,4 +67,5 @@ test("the release version is stamped", async () => {
   const cur = await currentVersion();
   assert.equal(cur.html, v, "run `npm run stamp`");
   assert.equal(cur.js, v, "run `npm run stamp`");
+  assert.equal(cur.css, v, "style.css is out of date: run `npm run stamp`");
 });
