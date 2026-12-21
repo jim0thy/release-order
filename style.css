@@ -123,4 +123,4 @@ a.card-body:hover .title { text-decoration: underline; text-underline-offset: 3p
 }
 
 /* Written by scripts/stamp.mjs: main.js checks it to spot a stale cached copy of this file. */
-:root { --release: "0bfc0c0294"; }
+:root { --release: "7c2025b161"; }
